@@ -4,21 +4,14 @@
   "description": "${project.description}",
   "dependencies": [
     {
-      "name": "__DEPENDENCY_APP_NAME__",
-      "version": "__^SEMVER__",
+      "name": "app-mgr-services",
+      "version": "^1.0.0-SNAPSHOT",
       "preRelease": "only"
     }
   ],
   "modules": [
     {
-      "name": "__MODULE_NAME__",
-      "version": "latest",
-      "preRelease": "only"
-    }
-  ],
-  "uiModules": [
-    {
-      "name": "__UI_MODULE_NAME__",
+      "name": "folio-module-sidecar",
       "version": "latest",
       "preRelease": "only"
     }

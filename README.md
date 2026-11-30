@@ -1,15 +1,9 @@
-# app-__APPNAME__
+# app-sidecar
 
-__APP_DESCRIPTION__
+Application descriptor for the FOLIO Sidecar application
 
 ## Modules
 
-| Module name       |
-|:------------------|
-| `mod-__APPNAME__` |
-
-## UI Modules
-
-| Module name         |
-|:--------------------|
-| `folio___APPNAME__` |
+| Module name            |
+|:-----------------------|
+| `folio-module-sidecar` |
