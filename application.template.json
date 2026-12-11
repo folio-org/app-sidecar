@@ -2,6 +2,7 @@
   "name": "${project.name}",
   "version": "${project.version}",
   "description": "${project.description}",
+  "scope": "platform",
   "dependencies": [
     {
       "name": "app-mgr-services",
