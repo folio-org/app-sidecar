@@ -1,13 +1,13 @@
 {
-  "id" : "app-sidecar-1.0.0-SNAPSHOT.100200000000024",
+  "id" : "app-sidecar-1.0.0-SNAPSHOT.100200000000054",
   "name" : "app-sidecar",
-  "version" : "1.0.0-SNAPSHOT.100200000000024",
+  "version" : "1.0.0-SNAPSHOT.100200000000054",
   "description" : "Application descriptor for the FOLIO Sidecar application",
   "scope" : "platform",
   "modules" : [ {
-    "id" : "folio-module-sidecar-4.1.0-SNAPSHOT.2580",
+    "id" : "folio-module-sidecar-4.1.0-SNAPSHOT.2585",
     "name" : "folio-module-sidecar",
-    "version" : "4.1.0-SNAPSHOT.2580"
+    "version" : "4.1.0-SNAPSHOT.2585"
   } ],
   "uiModules" : [ ],
   "dependencies" : [ {
@@ -16,7 +16,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "folio-module-sidecar-4.1.0-SNAPSHOT.2580",
+    "id" : "folio-module-sidecar-4.1.0-SNAPSHOT.2585",
     "name" : "FOLIO Module Sidecar",
     "requires" : [ {
       "id" : "module-bootstraps",
